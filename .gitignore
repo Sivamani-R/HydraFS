@@ -1,0 +1,5 @@
+HideMe.txt
+*.db
+*.json
+__pycache__/
+.idea/
